@@ -128,10 +128,6 @@ An interactive Power BI dashboard was developed to present the key findings thro
 - CGPA Comparison by Placement Status
 - Average Salary Package by Job Role
 
-**Dashboard Preview:**
-
-![Graduate Employability Dashboard](images/Dashboard.png)
-
 ## 💡 Conclusion
 
 This project provides insights into graduate employability by analyzing academic performance, skill assessments, internship experience, placement outcomes, and salary packages.
